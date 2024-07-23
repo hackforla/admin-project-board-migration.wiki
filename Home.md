@@ -5,7 +5,7 @@ Welcome to the admin-project-board-migration wiki!
 1. Copy Cards
 1. Delete Cards
 
-### Separate Boards Migration
+### Multiple Boards Migration
 1. Add labels to repo that match board names
 1. Add labels to issues
 1. Define column names (all columns from all boards)

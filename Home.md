@@ -1,11 +1,11 @@
 Welcome to the admin-project-board-migration wiki!
 
-### Cards to copy
+### Cards to Copy
 1. [Create migration issue](https://github.com/hackforla/product-management/wiki/GitHub-Project-Board-Migration-Issue)
 1. Copy Cards
 1. Delete Cards
 
-### Separate boards
+### Separate Boards Migration
 1. Add labels to repo that match board names
 1. Add labels to issues
 1. Define column names (all columns from all boards)
@@ -16,12 +16,14 @@ Welcome to the admin-project-board-migration wiki!
 1. Change automation temporarily to done, and move all closed issues to the new board, change back automation
 1. Delete the classic boards
 
-### Issue not on board
-1. Go to issues tab and add all issues that are not on the new project board, to the board, in the new issue approval column
-
-### Migrate
+### Single Board Migration
 1. Migrate board
 1. After migrating the old board is closed, delete the classic board
+
+### Issue not on Board
+1. Go to issues tab and add all issues that are not on the new project board, to the board, in the new issue approval column
+
+
 
 ### Customize (optional)
 1. Add role views

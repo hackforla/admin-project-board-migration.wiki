@@ -25,7 +25,7 @@ Welcome to the admin-project-board-migration wiki!
 1. Migrate board
 1. After migrating the old board is closed, delete the classic board
 
-### Issue not on Board
+### Issues not on Board
 1. Go to issues tab and add all issues that are not on the new project board, to the board, in the new issue approval column
 
 

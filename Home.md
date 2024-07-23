@@ -38,6 +38,7 @@ Welcome to the admin-project-board-migration wiki!
 1. Make sure the new repo is linked to the new project board and the open roles board
 1. Make sure all old project boards are deleted
 1. Make sure there are no issues that are not on the project board
+1. Add the Migration issue to their board, in the in progress column.
 1. Check team's wiki to see if they have any remaining activities (such as updating their wiki)
    1. If no open activities, close the migration issue
-   1. If yes open activities, add details to the action items or in a comment
+   1. If yes open activities, add details to the action items or in a comment and move issue to questions column

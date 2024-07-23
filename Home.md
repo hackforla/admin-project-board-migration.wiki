@@ -7,6 +7,7 @@ Welcome to the admin-project-board-migration wiki!
    ```
    if yes, do this section
 1. [Create migration issue](https://github.com/hackforla/product-management/wiki/GitHub-Project-Board-Migration-Issue)
+1. Add it to 2.01 in the Resources section of your issue 
 1. Copy Cards
 1. Delete Cards
 

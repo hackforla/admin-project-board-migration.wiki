@@ -3,7 +3,7 @@ Welcome to the admin-project-board-migration wiki!
 ### Cards to Copy
 1. Check to see if there are cards on the board by using this filter on the project board
    ```
-   is:card
+   is:note
    ```
    if yes, do this section
 1. [Create migration issue](https://github.com/hackforla/product-management/wiki/GitHub-Project-Board-Migration-Issue)
